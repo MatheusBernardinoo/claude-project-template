@@ -1,0 +1,35 @@
+# outputs/ is not tracked by default.
+# Add specific output files to the repo intentionally when they should be versioned.
+outputs/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets/
+
+# Claude Code local settings (machine-specific, never commit)
+.claude/settings.local.json
+
+# Node (if this project ever uses it)
+node_modules/
+npm-debug.log*
+
+# Python (if this project ever uses it)
+__pycache__/
+*.pyc
+.venv/
